@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="es-CR" data-type="service" data-radius="soft" data-buttons="solid">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Reservar cita en línea | Clínica Poró, Barrio Escalante</title>
+<meta name="description" content="Elija el tipo de cita, el día y la hora en el calendario de Clínica Poró, y confirme en línea o por WhatsApp. Lunes a sábado.">
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CR">
+<meta property="og:title" content="Reservar cita en línea | Clínica Poró, Barrio Escalante">
+<meta property="og:description" content="Elija el tipo de cita, el día y la hora en el calendario de Clínica Poró, y confirme en línea o por WhatsApp. Lunes a sábado.">
+<meta property="og:image" content="assets/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<!-- SUSTITUIR cuando exista el dominio real de la clínica: <link rel="canonical" href="https://DOMINIO-REAL/reservar.html"> -->
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#eeede6">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400;500&family=Red+Hat+Text:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<script>document.documentElement.classList.add('js');setTimeout(function(){var e=document.querySelectorAll('[data-enter]');for(var i=0;i<e.length;i++)e[i].classList.add('is-in')},1200)</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dentist",
+  "@id": "#clinica",
+  "name": "Clínica Poró · Ortodoncia y odontología",
+  "description": "Clínica de ortodoncia y odontología general en Barrio Escalante, San José, Costa Rica. Datos de ejemplo.",
+  "image": "assets/img/hero-sonrisa-brackets.jpg",
+  "telephone": "+506 2000‑0000",
+  "email": "citas@clinicaporo.example",
+  "priceRange": "₡₡",
+  "currenciesAccepted": "CRC",
+  "paymentAccepted": "Efectivo, tarjeta de crédito y débito, SINPE Móvil",
+  "medicalSpecialty": [
+    "Orthodontic",
+    "Dentistry"
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Avenida 7, calle 33 (del Farolito, 125 m al norte)",
+    "addressLocality": "Barrio Escalante, San José",
+    "addressRegion": "San José",
+    "addressCountry": "CR"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "08:00",
+      "closes": "18:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Saturday",
+      "opens": "08:00",
+      "closes": "12:00"
+    }
+  ],
+  "areaServed": "San José, Costa Rica"
+}
+</script>
+</head>
+<body>
+<!-- Menú y pie repetidos en cada página a propósito: el sitio se abre con doble clic, sin servidor. -->
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <a class="logo" href="index.html" aria-label="Clínica Poró, ir a Inicio"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#19213a"/><g fill="#eeede6"><circle cx="8.5" cy="23" r="2.6"/><circle cx="10.6" cy="16" r="2.8"/><circle cx="15" cy="11.2" r="3"/><circle cx="31.5" cy="23" r="2.6"/><circle cx="29.4" cy="16" r="2.8"/><circle cx="25" cy="11.2" r="3"/></g><circle cx="20" cy="9.6" r="3.2" fill="#e0566e"/><path d="M12 29c4.6 3.4 11.4 3.4 16 0" fill="none" stroke="#eeede6" stroke-width="2.2" stroke-linecap="round"/></svg><span>Poró<small>Ortodoncia y odontología</small></span></a>
+    <nav aria-label="Principal">
+      <ul class="nav__links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="tratamientos.html">Tratamientos</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="sonrisas.html">Sonrisas</a></li>
+        <li><a href="reservar.html" aria-current="page">Reservar</a></li>
+        <li><a href="preguntas.html">Preguntas frecuentes</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+    <a class="btn nav__cta" href="reservar.html">Reservar cita</a>
+    <a class="btn nav__cta--tablet" href="reservar.html">Reservar cita</a>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu-movil" aria-label="Abrir menú">
+      <svg class="i-open" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 7h16M3 15h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <svg class="i-close" viewBox="0 0 22 22" aria-hidden="true"><path d="M5 5l12 12M17 5L5 17" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+<div class="nav__sheet" id="menu-movil">
+  <div class="wrap">
+    <nav aria-label="Menú del celular">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="tratamientos.html">Tratamientos</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="sonrisas.html">Sonrisas</a></li>
+        <li><a href="reservar.html" aria-current="page">Reservar</a></li>
+        <li><a href="preguntas.html">Preguntas frecuentes</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+    <a class="btn" href="reservar.html">Reservar cita</a>
+    <p class="nav__sheet-info">Avenida 7, calle 33, Barrio Escalante, San José<br>Lunes a viernes 8:00 a.&nbsp;m. a 6:00 p.&nbsp;m. · Sábados 8:00 a.&nbsp;m. a 12:00 mediodía</p>
+  </div>
+</div>
+
+<!-- taste-skill · tipo: service · hero: film (foto en marco, palabras en caja de tinta) · nav: logo a la izquierda (pedido por el cliente) · cierre: close-photo · pie: footer-visit · ritmo: surface-pairs · botones: solid · marca: dots (arco dental de puntos) · momento: picture-develops · paleta propia "ceniza y poró" · tipos: Red Hat Display / Red Hat Text -->
+<main id="contenido">
+  <section class="page-head" aria-labelledby="ph-h" style="padding-bottom: var(--s-6)">
+    <div class="wrap">
+      <div class="page-head__grid">
+        <h1 id="ph-h">Reservar cita</h1>
+        <p class="t-lead">Cinco pasos y menos de dos minutos. Puede confirmar aquí o enviar el resumen por WhatsApp.</p>
+      </div>
+      <div class="page-head__foot">
+        <p class="demo-banner" role="note"><span><b>Demostración:</b> esta reserva es un ejemplo y no se envía a ninguna clínica real.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="reserva" aria-label="Reserva de cita" style="padding-top: var(--s-4)">
+    <div class="wrap booking">
+      <div class="booking__main">
+        <div id="flujo">
+          <p class="note" id="cancelada" hidden role="status">La cita anterior se canceló. Puede elegir otra cuando guste.</p>
+          <ol class="steps" aria-label="Pasos de la reserva">
+            <li>Tipo de cita</li><li>Día</li><li>Hora</li><li>Sus datos</li><li>Confirmar</li>
+          </ol>
+
+          <section class="paso" data-paso="1" aria-labelledby="p1-h">
+            <h2 id="p1-h">¿Qué tipo de cita necesita?</h2>
+            <fieldset style="border:0;padding:0;margin:0">
+              <legend class="sr-only">Tipo de cita</legend>
+              <div class="types">
+                <div class="type-opt"><input type="radio" name="tipo" id="t-valoracion" value="valoracion"><label for="t-valoracion"><b>Valoración de ortodoncia</b><span>Primera cita: diagnóstico, plan y costo.</span><em>45 min · desde ₡25 000</em></label></div>
+                <div class="type-opt"><input type="radio" name="tipo" id="t-control" value="control"><label for="t-control"><b>Control de brackets</b><span>Ajuste mensual para pacientes en tratamiento.</span><em>30 min · incluido en su plan</em></label></div>
+                <div class="type-opt"><input type="radio" name="tipo" id="t-infantil" value="infantil"><label for="t-infantil"><b>Ortodoncia infantil</b><span>Valoración para niños desde los 6 años.</span><em>45 min · desde ₡25 000</em></label></div>
+                <div class="type-opt"><input type="radio" name="tipo" id="t-limpieza" value="limpieza"><label for="t-limpieza"><b>Limpieza o chequeo</b><span>Revisión y limpieza para toda la familia.</span><em>45 min · desde ₡30 000</em></label></div>
+                <div class="type-opt"><input type="radio" name="tipo" id="t-urgencia" value="urgencia"><label for="t-urgencia"><b>Urgencia</b><span>Dolor, un bracket suelto o un diente quebrado.</span><em>30 min · desde ₡25 000</em></label></div>
+              </div>
+            </fieldset>
+            <p class="field__error" id="p1-error" hidden>Elija un tipo de cita para continuar.</p>
+            <div class="paso__nav"><span></span><button class="btn" type="button" id="p1-sig">Elegir el día<svg class="arrow" viewBox="0 0 14 14" aria-hidden="true"><path d="M1 7h11M8 3l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+          </section>
+
+          <section class="paso" data-paso="2" aria-labelledby="p2-h" hidden>
+            <h2 id="p2-h">Elija el día</h2>
+            <p class="muted">Lunes a viernes, y sábados en la mañana. Se muestran las próximas cinco semanas; domingos y feriados de Costa Rica aparecen cerrados.</p>
+            <div class="cal" id="calendario" aria-live="polite"></div>
+            <p class="cal__legend" aria-hidden="true"><span>Disponible</span><span class="lg-sel">Elegido</span><span class="lg-hol">Feriado</span><span class="lg-off">Cerrado o pasado</span></p>
+            <p class="field__error" id="p2-error" hidden>Elija un día disponible en el calendario.</p>
+            <div class="paso__nav"><button class="btn btn--secondary" type="button" id="p2-ant">Volver</button><button class="btn" type="button" id="p2-sig">Elegir la hora<svg class="arrow" viewBox="0 0 14 14" aria-hidden="true"><path d="M1 7h11M8 3l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+          </section>
+
+          <section class="paso" data-paso="3" aria-labelledby="p3-h" hidden>
+            <h2 id="p3-h">Elija la hora</h2>
+            <p class="chosen-day" id="dia-elegido"></p>
+            <p class="muted t-small">Hora de Costa Rica (UTC-6). Cada cita empieza en punto o a la media hora.</p>
+            <div id="horas"></div>
+            <p class="field__error" id="p3-error" hidden>Elija una de las horas libres.</p>
+            <div class="paso__nav"><button class="btn btn--secondary" type="button" id="p3-ant">Volver</button><button class="btn" type="button" id="p3-sig">Escribir sus datos<svg class="arrow" viewBox="0 0 14 14" aria-hidden="true"><path d="M1 7h11M8 3l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+          </section>
+
+          <section class="paso" data-paso="4" aria-labelledby="p4-h" hidden>
+            <h2 id="p4-h">Sus datos</h2>
+            <form class="form" id="form-datos" novalidate>
+              <div class="field">
+              <label for="f-nombre">Nombre completo del paciente</label>
+              <input id="f-nombre" name="nombre" type="text" aria-describedby="err-nombre" autocomplete="name" required>
+              
+              <p class="field__error" id="err-nombre" hidden></p>
+            </div>
+              <div class="field">
+              <label for="f-telefono">Teléfono</label>
+              <input id="f-telefono" name="telefono" type="tel" aria-describedby="err-telefono hint-telefono" autocomplete="tel" inputmode="tel" required>
+              <p class="field__hint" id="hint-telefono">8 dígitos, por ejemplo 8888-8888</p>
+              <p class="field__error" id="err-telefono" hidden></p>
+            </div>
+              <div class="field">
+              <label for="f-correo">Correo electrónico</label>
+              <input id="f-correo" name="correo" type="email" aria-describedby="err-correo" autocomplete="email" inputmode="email" required>
+              
+              <p class="field__error" id="err-correo" hidden></p>
+            </div>
+              <div class="field">
+              <label for="f-edad">Edad del paciente</label>
+              <input id="f-edad" name="edad" type="text" aria-describedby="err-edad hint-edad" inputmode="numeric" autocomplete="off" maxlength="2" required>
+              <p class="field__hint" id="hint-edad">En años</p>
+              <p class="field__error" id="err-edad" hidden></p>
+            </div>
+              <div class="field field--full">
+              <label for="f-comentario">Comentario <span class="opt">(opcional)</span></label>
+              <textarea id="f-comentario" name="comentario" aria-describedby="err-comentario hint-comentario" maxlength="400"></textarea>
+              <p class="field__hint" id="hint-comentario">Por ejemplo: tengo brackets de otra clínica, o es para mi hija.</p>
+              <p class="field__error" id="err-comentario" hidden></p>
+            </div>
+              <p class="form__status" id="form-status" role="status"></p>
+              <div class="paso__nav field--full"><button class="btn btn--secondary" type="button" id="p4-ant">Volver</button><button class="btn" type="submit">Revisar mi cita<svg class="arrow" viewBox="0 0 14 14" aria-hidden="true"><path d="M1 7h11M8 3l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+            </form>
+          </section>
+
+          <section class="paso" data-paso="5" aria-labelledby="p5-h" hidden>
+            <h2 id="p5-h">Revise su cita</h2>
+            <div class="review">
+              <p class="review__when" id="rev-cuando"></p>
+              <dl>
+                <dt>Tipo de cita</dt><dd id="rev-tipo"></dd>
+                <dt>Paciente</dt><dd id="rev-paciente"></dd>
+                <dt>Contacto</dt><dd id="rev-contacto"></dd>
+                <dt>Comentario</dt><dd id="rev-comentario"></dd>
+                <dt>Lugar</dt><dd>Clínica Poró · Ortodoncia y odontología<br>Avenida 7, calle 33, Barrio Escalante, San José. Del Farolito, 125 metros al norte, casa esquinera color ceniza.</dd>
+              </dl>
+              <p class="tz">Horario de Costa Rica (UTC-6).</p>
+            </div>
+            <div class="confirm-actions">
+              <button class="btn" type="button" id="btn-confirmar">Confirmar cita</button>
+              <button class="btn btn--secondary" type="button" id="btn-confirmar-wa"><img class="ic-wa" src="assets/icons/whatsapp.svg" alt="" width="20" height="20">Confirmar por WhatsApp</button>
+            </div>
+            <div class="paso__nav"><button class="btn btn--secondary" type="button" id="p5-ant">Volver a mis datos</button></div>
+          </section>
+        </div>
+
+        <section class="paso" id="cita-hecha" aria-labelledby="hecha-h" hidden>
+          <p class="done__badge" role="status"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="8" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M5.5 9.2l2.3 2.3 4.6-4.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Cita apartada (demostración)</p>
+          <h2 id="hecha-h">Su cita</h2>
+          <div class="review done">
+            <p class="review__when" id="hecha-cuando"></p>
+            <dl>
+              <dt>Tipo de cita</dt><dd id="hecha-tipo"></dd>
+              <dt>Paciente</dt><dd id="hecha-paciente"></dd>
+              <dt>Lugar</dt><dd>Clínica Poró · Ortodoncia y odontología<br>Avenida 7, calle 33, Barrio Escalante, San José. Del Farolito, 125 metros al norte, casa esquinera color ceniza.</dd>
+            </dl>
+            <p class="tz">Horario de Costa Rica (UTC-6). <span id="hecha-guardado"></span></p>
+          </div>
+          <div class="done__actions">
+            <a class="btn btn--secondary" id="hecha-wa" href="contacto.html" target="_blank" rel="noopener"><img class="ic-wa" src="assets/icons/whatsapp.svg" alt="" width="20" height="20">Enviar resumen por WhatsApp</a>
+            <button class="btn btn--secondary" type="button" id="btn-cambiar">Cambiar día u hora</button>
+            <button class="btn btn--secondary" type="button" id="btn-cancelar">Cancelar cita</button>
+          </div>
+          <p class="muted t-small">Recuerde: es una demostración. Ninguna clínica recibió esta cita.</p>
+        </section>
+      </div>
+
+      <aside class="booking__aside" aria-labelledby="res-h">
+        <div class="summary" aria-live="polite">
+          <h2 id="res-h">Su cita</h2>
+          <dl>
+            <dt>Tipo</dt><dd id="res-tipo" class="is-empty">Por elegir</dd>
+            <dt>Día</dt><dd id="res-dia" class="is-empty">Por elegir</dd>
+            <dt>Hora</dt><dd id="res-hora" class="is-empty">Por elegir</dd>
+            <dt>Paciente</dt><dd id="res-paciente" class="is-empty">Por elegir</dd>
+            <dt>Lugar</dt><dd>Clínica Poró, Avenida 7, calle 33, Barrio Escalante, San José</dd>
+          </dl>
+          <p class="tz">Horario de Costa Rica (UTC-6). <span id="reloj-cr"></span></p>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+<footer class="footer" aria-label="Pie de página">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div class="footer__visit">
+        <a class="logo" href="index.html" aria-label="Clínica Poró, ir a Inicio"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#19213a"/><g fill="#eeede6"><circle cx="8.5" cy="23" r="2.6"/><circle cx="10.6" cy="16" r="2.8"/><circle cx="15" cy="11.2" r="3"/><circle cx="31.5" cy="23" r="2.6"/><circle cx="29.4" cy="16" r="2.8"/><circle cx="25" cy="11.2" r="3"/></g><circle cx="20" cy="9.6" r="3.2" fill="#e0566e"/><path d="M12 29c4.6 3.4 11.4 3.4 16 0" fill="none" stroke="#eeede6" stroke-width="2.2" stroke-linecap="round"/></svg><span>Clínica Poró</span></a>
+        <address class="footer__address">Avenida 7, calle 33,<br>Barrio Escalante, San José</address>
+        <p class="footer__senas">Del Farolito, 125 metros al norte, casa esquinera color ceniza.</p>
+        <p><a class="link" href="contacto.html#como-llegar">Ver cómo llegar</a></p>
+      </div>
+      <div class="footer__col">
+        <h3>Contacto</h3>
+        <ul>
+          <li><a href="tel:+50620000000">+506 2000‑0000</a></li>
+          <li><a href="contacto.html" data-wa="general">WhatsApp +506 8000‑0000</a></li>
+          <li><a href="mailto:citas@clinicaporo.example">citas@clinicaporo.example</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h3>Horario</h3>
+        <ul>
+          <li><span>Lunes a viernes<br>8:00 a.&nbsp;m. a 6:00 p.&nbsp;m.</span></li>
+          <li><span>Sábados<br>8:00 a.&nbsp;m. a 12:00 mediodía</span></li>
+          <li><span>Domingos y feriados: cerrado</span></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h3>Páginas</h3>
+        <ul><li><a href="index.html">Inicio</a></li><li><a href="tratamientos.html">Tratamientos</a></li><li><a href="nosotros.html">Nosotros</a></li><li><a href="sonrisas.html">Sonrisas</a></li><li><a href="reservar.html">Reservar</a></li><li><a href="preguntas.html">Preguntas frecuentes</a></li><li><a href="contacto.html">Contacto</a></li></ul>
+      </div>
+    </div>
+    <div class="footer__legal">
+      <span>© <span data-year>2026</span> Clínica Poró · San José, Costa Rica</span>
+      <nav aria-label="Legal">
+        <a href="privacidad.html">Aviso de privacidad</a>
+        <a href="privacidad.html#creditos">Fotografías vía Unsplash</a>
+      </nav>
+      <p class="footer__demo">Sitio de demostración: el nombre de la clínica, las personas, la dirección, los teléfonos, el correo y los precios son de ejemplo.</p>
+    </div>
+  </div>
+</footer>
+<a class="wa-float" href="contacto.html" data-wa="general" aria-label="Escribir a la clínica por WhatsApp">
+  <img src="assets/icons/whatsapp.svg" alt="" width="36" height="36"><span class="wa-float__tip" aria-hidden="true">Escríbanos por WhatsApp</span>
+</a>
+<script src="js/main.js"></script>
+<script src="js/reserva.js"></script>
+</body>
+</html>

@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="es-ES">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.classList.add("js");</script>
+
+  <!-- SEO básico. DATOS DE EJEMPLO: ajusta nombre, ciudad y textos reales. -->
+  <title>Clínica Dental Olmo | Ortodoncia y dentista en Chamberí, Madrid</title>
+  <meta name="description" content="Clínica dental en Chamberí, Madrid: ortodoncia con brackets y alineadores invisibles, implantes, blanqueamiento, limpieza y odontopediatría. Pide cita online.">
+  <meta name="keywords" content="dentista Chamberí, ortodoncia Madrid, alineadores invisibles, implantes dentales Madrid, odontopediatría, blanqueamiento dental, clínica dental Madrid">
+  <meta name="theme-color" content="#f7f1df">
+  <link rel="canonical" href="https://www.clinicaolmo.es/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Clínica Dental Olmo | Ortodoncia y dentista en Chamberí">
+  <meta property="og:description" content="Ortodoncia, implantes y odontología familiar, explicados antes de empezar. Pide cita online.">
+  <meta property="og:image" content="assets/img/hero-gabinete.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vollkorn:wght@600&family=Hanken+Grotesk:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Datos estructurados de clínica dental (schema.org/Dentist). DATOS DE EJEMPLO. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dentist",
+    "name": "Clínica Dental Olmo",
+    "description": "Clínica de ortodoncia y odontología general en Chamberí, Madrid.",
+    "url": "https://www.clinicaolmo.es/",
+    "image": "https://www.clinicaolmo.es/assets/img/hero-gabinete.jpg",
+    "telephone": "+34 910 123 456",
+    "email": "hola@clinicaolmo.es",
+    "priceRange": "€€",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Calle de Fernández de los Ríos, 47, 1.º",
+      "postalCode": "28015",
+      "addressLocality": "Madrid",
+      "addressRegion": "Comunidad de Madrid",
+      "addressCountry": "ES"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 40.4351, "longitude": -3.7092 },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:00", "closes": "14:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "16:00", "closes": "20:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "10:00", "closes": "14:00" }
+    ],
+    "medicalSpecialty": ["Dentistry", "Orthodontics"],
+    "availableService": [
+      { "@type": "MedicalProcedure", "name": "Ortodoncia con brackets" },
+      { "@type": "MedicalProcedure", "name": "Alineadores invisibles" },
+      { "@type": "MedicalProcedure", "name": "Implantes dentales" },
+      { "@type": "MedicalProcedure", "name": "Blanqueamiento dental" },
+      { "@type": "MedicalProcedure", "name": "Limpieza e higiene dental" },
+      { "@type": "MedicalProcedure", "name": "Odontopediatría" },
+      { "@type": "MedicalProcedure", "name": "Revisión y primera visita" }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <!-- ============ 1. CABECERA ============ -->
+  <header class="cabecera">
+    <div class="container cabecera-fila">
+      <a class="marca" href="#inicio" aria-label="Clínica Dental Olmo, ir al inicio">
+        <svg class="marca-signo" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 3c-5 0-9 3.6-9 8.6 0 3.2 1.5 5.2 2.3 8.3.8 3.3 1.2 9.1 3.6 9.1 2.2 0 1.7-6.6 3.1-6.6s.9 6.6 3.1 6.6c2.4 0 2.8-5.8 3.6-9.1.8-3.1 2.3-5.1 2.3-8.3C25 6.6 21 3 16 3Z"/></svg>
+        <span class="marca-nombre">Olmo</span>
+        <span class="marca-sub">clínica dental</span>
+      </a>
+      <nav class="nav" aria-label="Principal">
+        <ul id="menu-principal" class="nav-lista">
+          <li><a href="#clinica">La clínica</a></li>
+          <li><a href="#equipo">Equipo</a></li>
+          <li><a href="#tratamientos">Tratamientos</a></li>
+          <li><a href="#primera-visita">Primera visita</a></li>
+          <li><a href="#preguntas">Preguntas</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+      <div class="cabecera-acciones">
+        <a class="btn btn--primario btn--cabecera" href="#reserva">Pedir cita</a>
+        <button class="btn btn--menu" type="button" aria-expanded="false" aria-controls="menu-principal" data-menu-boton>
+          <span class="menu-icono" aria-hidden="true"></span><span data-menu-texto>Menú</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- ============ 2. HERO ============ -->
+    <section class="hero" id="inicio" aria-labelledby="hero-titulo">
+      <div class="container hero-rejilla">
+        <div class="hero-texto">
+          <h1 id="hero-titulo">Tu dentista en Chamberí, sin prisas</h1>
+          <p class="lead">Ortodoncia, implantes y odontología familiar, explicados antes de empezar.</p>
+          <div class="acciones">
+            <a class="btn btn--primario" href="#reserva">Pedir cita</a>
+            <a class="btn" href="tel:+34910123456">Llamar al 910 123 456</a>
+          </div>
+          <!-- Se rellena desde js/reservas.js con los 3 próximos huecos libres -->
+          <div class="proximos" data-proximos-huecos hidden>
+            <p class="proximos-titulo">Próximas horas libres</p>
+            <div class="proximos-lista" data-proximos-lista></div>
+          </div>
+        </div>
+        <figure class="hero-foto foto">
+          <!-- SUSTITUIR por una foto real del gabinete de la clínica (horizontal, 1400 px o más) -->
+          <img src="assets/img/hero-gabinete.jpg" width="1400" height="933" fetchpriority="high"
+               alt="Gabinete dental luminoso con sillón de color coral junto a una ventana">
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ 3. QUIÉNES SOMOS ============ -->
+    <section class="seccion quienes" id="clinica" aria-labelledby="clinica-titulo">
+      <div class="container quienes-rejilla">
+        <figure class="quienes-foto foto">
+          <!-- SUSTITUIR por una foto real: un profesional explicando una radiografía a un paciente -->
+          <img src="assets/img/quienes-explicacion.jpg" width="1100" height="825" loading="lazy" decoding="async"
+               alt="Dentista señalando una radiografía en pantalla mientras la paciente escucha desde el sillón">
+          <figcaption>Antes de tratar, enseñamos la radiografía y explicamos qué vemos.</figcaption>
+        </figure>
+        <div class="quienes-texto">
+          <h2 id="clinica-titulo">Una consulta de barrio que explica</h2>
+          <!-- HISTORIA DE EJEMPLO: sustituir por la historia real de la clínica -->
+          <p class="lead">Abrimos en 2011 en un primer piso de Fernández de los Ríos, con dos sillones y la idea de tratar a los vecinos como nos gustaría que nos trataran.</p>
+          <p>Hoy atendemos a familias enteras: los peques en su primera revisión, sus padres con alineadores y los abuelos con implantes. El sitio ha crecido, la forma de trabajar no.</p>
+        </div>
+      </div>
+
+      <div class="container">
+        <h3 class="valores-titulo">Por qué confiar en nosotros</h3>
+        <ul class="valores">
+          <li>
+            <h4>Primero te explicamos</h4>
+            <p>Ves tus radiografías en pantalla y entiendes qué te pasa antes de decidir nada.</p>
+          </li>
+          <li>
+            <h4>Presupuesto cerrado</h4>
+            <p>Por escrito y sin sorpresas. Si algo cambia durante el tratamiento, lo hablamos antes.</p>
+          </li>
+          <li>
+            <h4>Tiempo para cada paciente</h4>
+            <p>Citas de media hora como mínimo. Nadie te mete prisa en el sillón.</p>
+          </li>
+          <li>
+            <h4>Toda la familia, una consulta</h4>
+            <p>Del primer diente de leche a la ortodoncia de adultos, con el mismo equipo.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Filosofía: una frase sobre tinta verde -->
+    <section class="banda-tinta" aria-label="Nuestra filosofía">
+      <div class="container">
+        <p class="declaracion">Preferimos que salgas entendiendo tu boca a que salgas con prisa.</p>
+        <a class="btn btn--claro" href="#primera-visita">Así es la primera visita</a>
+      </div>
+    </section>
+
+    <!-- ============ 4. EQUIPO ============ -->
+    <!-- EQUIPO DE EJEMPLO: nombres, especialidades, frases y fotos inventados.
+         Sustituir por el equipo real (añadir n.º de colegiado real si se desea). -->
+    <section class="seccion equipo" id="equipo" aria-labelledby="equipo-titulo">
+      <div class="container">
+        <div class="cabeza-partida">
+          <h2 id="equipo-titulo">Quién te va a atender</h2>
+          <p class="lead">Cuatro profesionales, cada uno en lo suyo, que comentan juntos los casos difíciles.</p>
+        </div>
+        <ul class="equipo-lista">
+          <li class="persona">
+            <!-- SUSTITUIR por retrato real (vertical 4:5) -->
+            <img src="assets/img/equipo-1.jpg" width="700" height="875" loading="lazy" decoding="async" alt="Retrato de la doctora Lucía Arranz con bata blanca, sonriendo al aire libre">
+            <h3>Dra. Lucía Arranz</h3>
+            <p class="persona-rol">Ortodoncia, directora clínica</p>
+            <blockquote><p>Antes de empezar te enseño cómo se van a mover tus dientes.</p></blockquote>
+          </li>
+          <li class="persona">
+            <img src="assets/img/equipo-2.jpg" width="700" height="875" loading="lazy" decoding="async" alt="Retrato del doctor Javier Montes con bata blanca y gafas, de brazos cruzados">
+            <h3>Dr. Javier Montes</h3>
+            <p class="persona-rol">Implantología y cirugía oral</p>
+            <blockquote><p>Un buen implante empieza por estudiar bien el hueso.</p></blockquote>
+          </li>
+          <li class="persona">
+            <img src="assets/img/equipo-3.jpg" width="700" height="875" loading="lazy" decoding="async" alt="Retrato del doctor Andrés Pozuelo con pijama sanitario azul, sonriendo">
+            <h3>Dr. Andrés Pozuelo</h3>
+            <p class="persona-rol">Odontología general y estética</p>
+            <blockquote><p>La mejor revisión es la que te deja tranquilo hasta la siguiente.</p></blockquote>
+          </li>
+          <li class="persona">
+            <img src="assets/img/equipo-4.jpg" width="700" height="875" loading="lazy" decoding="async" alt="Retrato de la doctora Marta Ibáñez con mascarilla, sosteniendo un espejo dental">
+            <h3>Dra. Marta Ibáñez</h3>
+            <p class="persona-rol">Odontopediatría</p>
+            <blockquote><p>Con los niños, primero jugamos con el espejo y luego miramos.</p></blockquote>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ 5. TRATAMIENTOS ============ -->
+    <section class="seccion tratamientos" id="tratamientos" aria-labelledby="trat-titulo">
+      <div class="container">
+        <h2 id="trat-titulo">Tratamientos</h2>
+        <div class="trat-rejilla">
+          <!-- Pestañas: solo visibles con JavaScript (sin JS se ven todas las fichas) -->
+          <div class="trat-pestanas" role="tablist" aria-label="Tratamientos" aria-orientation="vertical" data-pestanas>
+            <button type="button" role="tab" id="tab-brackets" aria-controls="ficha-brackets">Ortodoncia con brackets</button>
+            <button type="button" role="tab" id="tab-alineadores" aria-controls="ficha-alineadores">Alineadores invisibles</button>
+            <button type="button" role="tab" id="tab-implantes" aria-controls="ficha-implantes">Implantes</button>
+            <button type="button" role="tab" id="tab-blanqueamiento" aria-controls="ficha-blanqueamiento">Blanqueamiento</button>
+            <button type="button" role="tab" id="tab-limpieza" aria-controls="ficha-limpieza">Limpieza e higiene</button>
+            <button type="button" role="tab" id="tab-odontopediatria" aria-controls="ficha-odontopediatria">Odontopediatría</button>
+            <button type="button" role="tab" id="tab-primera-visita" aria-controls="ficha-primera-visita">Revisión y primera visita</button>
+          </div>
+
+          <div class="trat-fichas">
+            <!-- SUSTITUIR cada foto por una real de la clínica (cuadrada, 1000 px) -->
+            <article class="ficha" id="ficha-brackets" role="tabpanel" aria-labelledby="tab-brackets">
+              <img src="assets/img/trat-brackets.jpg" width="1000" height="1000" loading="lazy" decoding="async" alt="Primer plano de una sonrisa con brackets durante una revisión">
+              <div class="ficha-texto">
+                <h3>Ortodoncia con brackets</h3>
+                <p>Brackets metálicos o cerámicos, del color del diente, para alinear los dientes y corregir la mordida. Ajustamos cada cuatro a seis semanas y te decimos en cada visita cómo vas.</p>
+                <dl class="ficha-datos"><div><dt>Para quién</dt><dd>Niños desde los 10 a 12 años y adultos</dd></div><div><dt>Duración habitual</dt><dd>Entre uno y dos años, según el caso</dd></div></dl>
+                <a class="enlace" href="#reserva" data-reservar-tratamiento="brackets">Pedir cita de ortodoncia</a>
+              </div>
+            </article>
+            <article class="ficha" id="ficha-alineadores" role="tabpanel" aria-labelledby="tab-alineadores">
+              <img src="assets/img/trat-alineadores.jpg" width="1000" height="1000" loading="lazy" decoding="async" alt="Mujer colocándose un alineador transparente en los dientes superiores">
+              <div class="ficha-texto">
+                <h3>Alineadores invisibles</h3>
+                <p>Férulas transparentes hechas a medida que cambias cada una o dos semanas. Te las quitas para comer y para cepillarte, y casi nadie nota que las llevas.</p>
+                <dl class="ficha-datos"><div><dt>Para quién</dt><dd>Adolescentes y adultos constantes</dd></div><div><dt>Cómo empezamos</dt><dd>Escáner digital, sin pastas ni moldes</dd></div></dl>
+                <a class="enlace" href="#reserva" data-reservar-tratamiento="alineadores">Pedir estudio de alineadores</a>
+              </div>
+            </article>
+            <article class="ficha" id="ficha-implantes" role="tabpanel" aria-labelledby="tab-implantes">
+              <img src="assets/img/trat-implantes.jpg" width="1000" height="1000" loading="lazy" decoding="async" alt="Maqueta dental que muestra un implante con su corona entre dos dientes naturales">
+              <div class="ficha-texto">
+                <h3>Implantes</h3>
+                <p>Un implante de titanio sustituye la raíz del diente perdido y sobre él colocamos una corona fija. Antes estudiamos el hueso con una radiografía en 3D para planificar cada milímetro.</p>
+                <dl class="ficha-datos"><div><dt>Anestesia</dt><dd>Local; la mayoría de pacientes vuelve al trabajo al día siguiente</dd></div><div><dt>Resultado</dt><dd>Un diente fijo que muerde como el tuyo</dd></div></dl>
+                <a class="enlace" href="#reserva" data-reservar-tratamiento="implantes">Pedir valoración de implantes</a>
+              </div>
+            </article>
+            <article class="ficha" id="ficha-blanqueamiento" role="tabpanel" aria-labelledby="tab-blanqueamiento">
+              <img src="assets/img/trat-blanqueamiento.jpg" width="1000" height="1000" loading="lazy" decoding="async" alt="Mujer riendo con una sonrisa amplia y dientes claros, sobre fondo oscuro">
+              <div class="ficha-texto">
+                <h3>Blanqueamiento</h3>
+                <p>Aclaramos varios tonos tus dientes en consulta o con férulas para casa. Siempre después de una revisión y una limpieza, para que el resultado sea uniforme y no dé sensibilidad.</p>
+                <dl class="ficha-datos"><div><dt>Opciones</dt><dd>En consulta, en casa o combinado</dd></div><div><dt>Antes</dt><dd>Revisión y limpieza</dd></div></dl>
+                <a class="enlace" href="#reserva" data-reservar-tratamiento="blanqueamiento">Pedir cita de blanqueamiento</a>
+              </div>
+            </article>
+            <article class="ficha" id="ficha-limpieza" role="tabpanel" aria-labelledby="tab-limpieza">
+              <img src="assets/img/trat-limpieza.jpg" width="1000" height="1000" loading="lazy" decoding="async" alt="Cepillos de dientes de bambú en un vaso de cristal junto a unas ramas de eucalipto">
+              <div class="ficha-texto">
+                <h3>Limpieza e higiene</h3>
+                <p>Retiramos el sarro y las manchas, revisamos tus encías y te enseñamos a cepillar las zonas donde cuesta llegar. Lo ideal es venir una o dos veces al año.</p>
+                <dl class="ficha-datos"><div><dt>Duración</dt><dd>Unos 45 minutos</dd></div><div><dt>Incluye</dt><dd>Revisión de encías y consejos de cepillado</dd></div></dl>
+                <a class="enlace" href="#reserva" data-reservar-tratamiento="limpieza">Pedir cita de limpieza</a>
+              </div>
+            </article>
+            <article class="ficha" id="ficha-odontopediatria" role="tabpanel" aria-labelledby="tab-odontopediatria">
+              <img src="assets/img/trat-odontopediatria.jpg" width="1000" height="1000" loading="lazy" decoding="async" alt="Madre abrazando a su hijo pequeño en la orilla del mar, los dos sonriendo">
+              <div class="ficha-texto">
+                <h3>Odontopediatría</h3>
+                <p>Primeras visitas sin prisas para que los peques se familiaricen con la consulta. Selladores, flúor, empastes de leche y control de cómo crece la boca.</p>
+                <dl class="ficha-datos"><div><dt>Primera revisión</dt><dd>Con los primeros dientes, hacia el año</dd></div><div><dt>Acompañantes</dt><dd>Madre, padre o tutor, siempre dentro</dd></div></dl>
+                <a class="enlace" href="#reserva" data-reservar-tratamiento="odontopediatria">Pedir cita infantil</a>
+              </div>
+            </article>
+            <article class="ficha" id="ficha-primera-visita" role="tabpanel" aria-labelledby="tab-primera-visita">
+              <img src="assets/img/trat-revision.jpg" width="1000" height="1000" loading="lazy" decoding="async" alt="Dentista revisando radiografías de dientes sobre un negatoscopio">
+              <div class="ficha-texto">
+                <h3>Revisión y primera visita</h3>
+                <p>Exploración completa de dientes, encías y mordida, con radiografía si hace falta. Te llevas un plan por escrito con las opciones y su presupuesto cerrado.</p>
+                <dl class="ficha-datos"><div><dt>Duración</dt><dd>Unos 30 minutos</dd></div><div><dt>Te llevas</dt><dd>Plan y presupuesto por escrito</dd></div></dl>
+                <a class="enlace" href="#reserva" data-reservar-tratamiento="primera-visita">Pedir primera visita</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 6. PRIMERA VISITA ============ -->
+    <section class="seccion banda-papel visita" id="primera-visita" aria-labelledby="visita-titulo">
+      <div class="container">
+        <div class="cabeza-partida">
+          <h2 id="visita-titulo">Tu primera visita, paso a paso</h2>
+          <p class="lead">Media hora para conocernos. Sales sabiendo qué tienes y qué opciones hay.</p>
+        </div>
+        <ol class="pasos">
+          <li>
+            <h3>Te recibimos</h3>
+            <p>Rellenas una ficha breve de salud y pasas a la hora. Si vienes con niños, hay rincón de cuentos.</p>
+          </li>
+          <li>
+            <h3>Nos cuentas</h3>
+            <p>Qué te molesta, qué te gustaría cambiar y qué te preocupa. Sin tecnicismos.</p>
+          </li>
+          <li>
+            <h3>Exploramos</h3>
+            <p>Dientes, encías y mordida. Si hace falta, una radiografía que ves con nosotros en pantalla.</p>
+          </li>
+          <li>
+            <h3>Plan por escrito</h3>
+            <p>Opciones, plazos y presupuesto cerrado. Te lo llevas a casa y decides con calma.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ 7. ANTES Y DESPUÉS ============ -->
+    <!-- FOTOS DE EJEMPLO (Wikimedia Commons, Challiyan, CC BY-SA 4.0): NO son un caso real de la clínica, son dos personas
+         distintas. SUSTITUIR por fotos del mismo paciente (mismo encuadre y luz, 4:3,
+         1200 px o más) y solo con su consentimiento por escrito. -->
+    <section class="seccion antes-despues" id="casos" aria-labelledby="casos-titulo">
+      <div class="container casos-rejilla">
+        <div class="casos-texto">
+          <h2 id="casos-titulo">Antes y después</h2>
+          <p class="lead">Aquí irán casos reales de la clínica, publicados con permiso de cada paciente.</p>
+          <p class="nota-ejemplo">Fotos de ejemplo: no son un caso real de la clínica.</p>
+        </div>
+        <div class="caso">
+          <figure class="caso-foto">
+            <img src="assets/img/antes-ejemplo.jpg" width="1600" height="1200" loading="lazy" decoding="async"
+                 alt="Ejemplo de antes: vista frontal de cerca de unos dientes muy apiñados y torcidos, con los colmillos montados">
+            <figcaption>Antes: dientes apiñados (foto de ejemplo)</figcaption>
+          </figure>
+          <figure class="caso-foto">
+            <img src="assets/img/despues-ejemplo.jpg" width="1600" height="1200" loading="lazy" decoding="async"
+                 alt="Ejemplo de después: vista frontal de cerca de unos dientes alineados y ordenados">
+            <figcaption>Después: dientes alineados (foto de ejemplo)</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 8. OPINIONES ============ -->
+    <!-- TEXTO DE EJEMPLO: estas opiniones NO son reales. Sustituir por opiniones
+         verificadas de pacientes (con su permiso) o enlazar a las reseñas públicas. -->
+    <section class="seccion banda-arcilla opiniones" id="opiniones" aria-labelledby="opiniones-titulo">
+      <div class="container">
+        <h2 id="opiniones-titulo">Lo que cuentan los pacientes</h2>
+        <div class="opiniones-rejilla">
+          <figure class="opinion opinion--grande">
+            <blockquote><p>Llevaba años sin ir al dentista por miedo. Me explicaron cada paso antes de hacerlo y por primera vez salí tranquila.</p></blockquote>
+            <figcaption>Opinión de ejemplo, paciente de revisión</figcaption>
+          </figure>
+          <figure class="opinion">
+            <blockquote><p>Mi hijo pregunta cuándo vuelve a ver a la doctora del espejo.</p></blockquote>
+            <figcaption>Opinión de ejemplo, madre de un paciente infantil</figcaption>
+          </figure>
+          <figure class="opinion">
+            <blockquote><p>Me dieron el presupuesto de los alineadores por escrito y no cambió ni un euro.</p></blockquote>
+            <figcaption>Opinión de ejemplo, paciente de ortodoncia</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 9. PREGUNTAS FRECUENTES ============ -->
+    <!-- RESPUESTAS DE EJEMPLO: revisar precios, mutuas y financiación reales -->
+    <section class="seccion preguntas" id="preguntas" aria-labelledby="preguntas-titulo">
+      <div class="container preguntas-rejilla">
+        <div class="preguntas-cabeza">
+          <h2 id="preguntas-titulo">Preguntas frecuentes</h2>
+          <p>¿No encuentras la tuya? Llámanos al <a class="enlace" href="tel:+34910123456">910 123 456</a>.</p>
+        </div>
+        <div class="acordeon">
+          <details>
+            <summary>¿Cuánto cuesta la primera visita?</summary>
+            <p>La primera visita y el presupuesto no tienen coste. Si necesitas radiografías, te decimos el precio antes de hacerlas.</p>
+          </details>
+          <details>
+            <summary>¿Trabajáis con seguros o mutuas?</summary>
+            <p>Atendemos a pacientes de varias aseguradoras. Llámanos con el nombre de la tuya y te confirmamos qué cubre.</p>
+          </details>
+          <details>
+            <summary>¿Se puede pagar a plazos?</summary>
+            <p>Sí. Los tratamientos largos, como la ortodoncia o los implantes, se pueden pagar en cuotas mensuales.</p>
+          </details>
+          <details>
+            <summary>¿Brackets o alineadores invisibles?</summary>
+            <p>Depende de tu mordida y de tu constancia. Los alineadores se quitan y hay que llevarlos unas 22 horas al día; los brackets trabajan solos. En la primera visita te decimos cuál encaja contigo.</p>
+          </details>
+          <details>
+            <summary>¿Duele ponerse un implante?</summary>
+            <p>Se hace con anestesia local y durante la intervención no notas dolor. Los días siguientes puede haber molestias que se controlan con analgésicos habituales.</p>
+          </details>
+          <details>
+            <summary>¿A qué edad llevo a mi hijo por primera vez?</summary>
+            <p>Cuando salen los primeros dientes, hacia el año. Así se acostumbra a la consulta antes de necesitar nada.</p>
+          </details>
+          <details>
+            <summary>¿Qué hago si tengo una urgencia?</summary>
+            <p>Llámanos en horario de apertura y te buscamos un hueco el mismo día. Fuera de horario, el contestador te indica qué hacer.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 10. RESERVA DE CITA (DEMO) ============ -->
+    <section class="seccion banda-musgo reserva" id="reserva" aria-labelledby="reserva-titulo">
+      <div class="container reserva-rejilla">
+        <div class="reserva-cabeza">
+          <h2 id="reserva-titulo">Pide tu cita</h2>
+          <p class="lead">Elige tratamiento, día y hora. Te llevará un minuto.</p>
+          <p class="aviso-demo" role="note">Demostración: esta reserva es un ejemplo y no se envía a ninguna clínica real.</p>
+          <p class="reserva-zona"><span data-zona>Horario de Madrid (hora peninsular)</span></p>
+          <p class="reserva-tel">¿Prefieres hablar? <a class="enlace" href="tel:+34910123456">910 123 456</a></p>
+        </div>
+
+        <div class="reserva-app" id="reserva-app">
+          <noscript>
+            <p class="reserva-noscript">Para reservar online necesitas activar JavaScript. También puedes llamarnos al 910 123 456.</p>
+          </noscript>
+
+          <ol class="reserva-progreso" aria-label="Pasos de la reserva">
+            <li>Tratamiento</li>
+            <li>Día</li>
+            <li>Hora</li>
+            <li>Tus datos</li>
+            <li>Tu cita</li>
+          </ol>
+
+          <p class="reserva-seleccion" data-seleccion hidden></p>
+          <p class="reserva-estado" role="status" data-estado-reserva></p>
+
+          <!-- Paso 1 -->
+          <div class="reserva-paso" data-paso="1">
+            <h3 class="reserva-titulo">¿Para qué es la cita?</h3>
+            <p class="reserva-aviso" data-aviso-preseleccion hidden></p>
+            <fieldset class="opciones">
+              <legend class="sr">Tratamiento</legend>
+              <div class="opciones-lista" data-lista-tratamientos></div>
+            </fieldset>
+            <p class="reserva-error" data-error-paso role="alert"></p>
+            <div class="reserva-botones">
+              <button type="button" class="btn btn--primario" data-accion="seguir-1">Elegir día</button>
+            </div>
+          </div>
+
+          <!-- Paso 2 -->
+          <div class="reserva-paso" data-paso="2" hidden>
+            <h3 class="reserva-titulo">Elige un día</h3>
+            <p class="reserva-meta"><span data-rango-meses></span><br><span data-zona></span></p>
+            <div class="calendario">
+              <div class="calendario-cabeza" aria-hidden="true">
+                <span>lun</span><span>mar</span><span>mié</span><span>jue</span><span>vie</span><span>sáb</span><span>dom</span>
+              </div>
+              <div class="calendario-dias" data-calendario></div>
+            </div>
+            <p class="reserva-leyenda">Lunes a viernes de 9:00 a 14:00 y de 16:00 a 20:00. Sábados de 10:00 a 14:00. Domingos y festivos, cerrado.</p>
+            <p class="reserva-error" data-error-paso role="alert"></p>
+            <div class="reserva-botones">
+              <button type="button" class="btn" data-accion="atras">Atrás</button>
+            </div>
+          </div>
+
+          <!-- Paso 3 -->
+          <div class="reserva-paso" data-paso="3" hidden>
+            <h3 class="reserva-titulo">Elige la hora</h3>
+            <p class="reserva-meta"><span data-dia-elegido></span><br><span data-zona></span></p>
+            <ul class="leyenda" aria-label="Leyenda">
+              <li><span class="muestra muestra--libre" aria-hidden="true"></span>Libre</li>
+              <li><span class="muestra muestra--ocupada" aria-hidden="true"></span>Ocupada</li>
+              <li><span class="muestra muestra--elegida" aria-hidden="true"></span>Tu hora</li>
+            </ul>
+            <div class="horas" data-horas></div>
+            <p class="reserva-error" data-error-paso role="alert"></p>
+            <div class="reserva-botones">
+              <button type="button" class="btn" data-accion="atras">Cambiar día</button>
+              <button type="button" class="btn btn--primario" data-accion="seguir-3">Continuar</button>
+            </div>
+          </div>
+
+          <!-- Paso 4 -->
+          <div class="reserva-paso" data-paso="4" hidden>
+            <h3 class="reserva-titulo">Tus datos</h3>
+            <p class="reserva-meta" data-resumen-parcial></p>
+            <form class="formulario" data-form-datos novalidate>
+              <div class="campo">
+                <label for="f-nombre">Nombre y apellidos</label>
+                <input id="f-nombre" name="nombre" type="text" autocomplete="name" required aria-describedby="e-nombre">
+                <p class="campo-error" id="e-nombre" data-error="nombre"></p>
+              </div>
+              <div class="campo">
+                <label for="f-telefono">Teléfono móvil</label>
+                <input id="f-telefono" name="telefono" type="tel" inputmode="tel" autocomplete="tel" placeholder="600 123 456" required aria-describedby="e-telefono">
+                <p class="campo-error" id="e-telefono" data-error="telefono"></p>
+              </div>
+              <div class="campo">
+                <label for="f-email">Correo electrónico <span class="opcional">(opcional)</span></label>
+                <input id="f-email" name="email" type="email" inputmode="email" autocomplete="email" aria-describedby="e-email">
+                <p class="campo-error" id="e-email" data-error="email"></p>
+              </div>
+              <p class="formulario-nota">Demostración: tus datos solo se guardan en este navegador.</p>
+              <div class="reserva-botones">
+                <button type="button" class="btn" data-accion="atras">Atrás</button>
+                <button type="submit" class="btn btn--primario">Confirmar cita</button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Paso 5 -->
+          <div class="reserva-paso" data-paso="5" hidden>
+            <h3 class="reserva-titulo">Tu cita</h3>
+            <dl class="cita">
+              <div class="cita-principal">
+                <dt class="sr">Fecha y hora</dt>
+                <dd><span class="cita-dia" data-cita-dia></span> <span data-cita-fecha></span><br><span class="cita-hora" data-cita-hora></span></dd>
+              </div>
+              <div><dt>Tratamiento</dt><dd data-cita-tratamiento></dd></div>
+              <div><dt>A nombre de</dt><dd data-cita-nombre></dd></div>
+              <div><dt>Clínica</dt><dd data-cita-clinica></dd></div>
+              <div><dt>Dirección</dt><dd data-cita-direccion></dd></div>
+              <div><dt>Zona horaria</dt><dd data-zona></dd></div>
+            </dl>
+            <div class="reserva-botones" data-acciones-cita>
+              <button type="button" class="btn btn--primario" data-accion="cambiar">Cambiar día u hora</button>
+              <button type="button" class="btn" data-accion="pedir-cancelar">Cancelar cita</button>
+            </div>
+            <div class="reserva-botones" data-confirmar-cancelacion hidden>
+              <p class="reserva-pregunta">¿Seguro que quieres cancelar esta cita?</p>
+              <button type="button" class="btn btn--peligro" data-accion="si-cancelar">Sí, cancelar</button>
+              <button type="button" class="btn" data-accion="no-cancelar">No, mantenerla</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 11. CONTACTO ============ -->
+    <!-- DATOS DE CONTACTO DE EJEMPLO: dirección, teléfono, email, horario y transporte -->
+    <section class="seccion contacto" id="contacto" aria-labelledby="contacto-titulo">
+      <div class="container contacto-rejilla">
+        <div class="contacto-texto">
+          <h2 id="contacto-titulo">Cómo llegar</h2>
+          <address class="direccion">
+            Calle de Fernández de los Ríos, 47, 1.º<br>
+            28015 Madrid, Chamberí
+          </address>
+          <dl class="contacto-datos">
+            <div><dt>Metro</dt><dd>Quevedo (línea 2), a 5 minutos andando. Argüelles (líneas 3, 4 y 6), a 8 minutos.</dd></div>
+            <div><dt>Autobús</dt><dd>Líneas 2, 16, 61 y 202, parada Fernández de los Ríos.</dd></div>
+            <div><dt>Teléfono</dt><dd><a class="enlace" href="tel:+34910123456">910 123 456</a></dd></div>
+            <div><dt>Correo</dt><dd><a class="enlace" href="mailto:hola@clinicaolmo.es">hola@clinicaolmo.es</a></dd></div>
+          </dl>
+          <table class="horario">
+            <caption>Horario de Madrid (hora peninsular)</caption>
+            <tbody>
+              <tr><th scope="row">Lunes a viernes</th><td>9:00 a 14:00 y 16:00 a 20:00</td></tr>
+              <tr><th scope="row">Sábados</th><td>10:00 a 14:00</td></tr>
+              <tr><th scope="row">Domingos y festivos</th><td>Cerrado</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <figure class="mapa">
+          <!-- Mapa de OpenStreetMap. Ajusta bbox y marker a las coordenadas reales -->
+          <iframe title="Mapa de la clínica en Calle de Fernández de los Ríos, Madrid"
+                  src="https://www.openstreetmap.org/export/embed.html?bbox=-3.7152%2C40.4318%2C-3.7032%2C40.4384&amp;layer=mapnik&amp;marker=40.4351%2C-3.7092"
+                  loading="lazy" referrerpolicy="no-referrer"></iframe>
+          <figcaption>
+            <a class="enlace" href="https://www.openstreetmap.org/?mlat=40.4351&amp;mlon=-3.7092#map=17/40.4351/-3.7092" target="_blank" rel="noopener">Abrir el mapa en grande</a>
+            <a class="enlace" href="https://www.google.com/maps/search/?api=1&amp;query=Calle+de+Fern%C3%A1ndez+de+los+R%C3%ADos+47+28015+Madrid" target="_blank" rel="noopener">Cómo llegar con Google Maps</a>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ 12. PIE ============ -->
+  <footer class="pie">
+    <div class="container">
+      <div class="pie-mastil">
+        <p class="pie-marca">Olmo</p>
+        <a class="btn btn--claro" href="#reserva">Pedir cita</a>
+      </div>
+      <div class="pie-columnas">
+        <p>Clínica Dental Olmo<br>Calle de Fernández de los Ríos, 47, 1.º<br>28015 Madrid</p>
+        <p><a href="tel:+34910123456">910 123 456</a><br><a href="mailto:hola@clinicaolmo.es">hola@clinicaolmo.es</a></p>
+        <ul class="pie-legal">
+          <li><a href="legal.html#aviso-legal">Aviso legal</a></li>
+          <li><a href="legal.html#privacidad">Política de privacidad</a></li>
+          <li><a href="legal.html#cookies">Política de cookies</a></li>
+        </ul>
+      </div>
+      <p class="pie-nota">Web de demostración con datos de ejemplo. Fotografías de stock de <a href="https://unsplash.com/license" target="_blank" rel="noopener">Unsplash</a>, pendientes de sustituir por fotos propias. Fotos de antes y después: Challiyan, <a href="https://commons.wikimedia.org/wiki/File:Sever_Crowding_of_teeth.jpg" target="_blank" rel="noopener">Wikimedia Commons</a> y <a href="https://commons.wikimedia.org/wiki/File:Canted_occlusal_plane.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener">CC BY-SA 4.0</a>, recortadas. Mapa de <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>. <span data-anio>2026</span></p>
+    </div>
+  </footer>
+
+  <script src="js/datos-clinica.js"></script>
+  <script src="js/reservas.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
