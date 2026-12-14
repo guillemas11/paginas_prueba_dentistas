@@ -160,7 +160,21 @@ window.waLink = waLink;
     for (var i = 0; i < els.length; i++) els[i].textContent = String(new Date().getFullYear());
   }
 
+  /* --- El botón flotante se esconde mientras el botón de WhatsApp del hero
+         está en pantalla, para no taparlo ni repetirlo ------------------- */
+  function flotante() {
+    var fl = document.querySelector(".wa-float");
+    var heroWa = document.querySelector(".hero [data-wa]");
+    if (!fl || !heroWa || !("IntersectionObserver" in window)) return;
+    new IntersectionObserver(function (en) {
+      var visible = en[0].isIntersecting;
+      fl.classList.toggle("is-hidden", visible);
+      if (visible) fl.setAttribute("tabindex", "-1"); else fl.removeAttribute("tabindex");
+    }).observe(heroWa);
+  }
+
   function init() {
+    flotante();
     armarWhatsApp();
     armarMenu();
     entrada();

@@ -745,3 +745,6 @@ a:hover > .photo img, .photo:hover img { transform: scale(1.025); }
   #tratamientos .section-head { margin-bottom: var(--s-6); }
   .peek__foot { margin-top: var(--s-5); }
 }
+
+.wa-float.is-hidden { opacity: 0; transform: scale(.8); pointer-events: none; }
+.wa-float { transition: transform .2s var(--ease), box-shadow .2s, opacity .2s; }
