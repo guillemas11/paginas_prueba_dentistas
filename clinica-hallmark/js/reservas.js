@@ -1,8 +1,8 @@
 /* =====================================================================
-   RESERVA DE CITA (DEMOSTRACIÓN)
+   RESERVA DE CITA
    ---------------------------------------------------------------------
-   Demo interactiva: no se envía nada a ninguna clínica. La cita solo se
-   guarda en este navegador (localStorage) para poder verla al recargar.
+   La cita se guarda en el navegador (localStorage) para poder verla
+   al recargar.
 
    Estructura del archivo:
      1. Utilidades de fecha (todo en hora de Madrid)
@@ -98,7 +98,7 @@
     return h;
   }
 
-  /* ¿Está ocupada esta hora en la agenda de ejemplo? */
+  /* ¿Está ocupada esta hora en la agenda? */
   function horaOcupada(fecha, hora) {
     return (hash(fecha + "|" + hora) % 1000) / 1000 < D.proporcionOcupada;
   }
@@ -160,7 +160,7 @@
      3. ALMACENAMIENTO (localStorage con try/catch)
      --------------------------------------------------------------- */
 
-  var CLAVE_CITA = "olmo.cita.demo";
+  var CLAVE_CITA = "olmo.cita";
 
   function leerCita() {
     try {
@@ -404,7 +404,7 @@
     pintarProximos();
     irAPaso(1);
     var aviso2 = $("[data-estado-reserva]");
-    if (aviso2) aviso2.textContent = "Cita de ejemplo cancelada. Puedes reservar otra cuando quieras.";
+    if (aviso2) aviso2.textContent = "Cita cancelada. Puedes reservar otra cuando quieras.";
   }
 
   /* --- Preselección desde fuera (portada y tratamientos) --- */

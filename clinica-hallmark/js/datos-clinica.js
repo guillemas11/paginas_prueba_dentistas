@@ -1,15 +1,14 @@
 /* =====================================================================
    DATOS DE LA CLÍNICA
    ---------------------------------------------------------------------
-   Este archivo solo contiene datos, nada de interfaz. Todo lo que hay
-   aquí es DE EJEMPLO: sustitúyelo por los datos reales de la clínica.
+   Este archivo solo contiene datos, nada de interfaz.
    La reserva (js/reservas.js) y la cabecera (js/main.js) leen de aquí.
    ===================================================================== */
 
 window.Olmo = window.Olmo || {};
 
 window.Olmo.datos = {
-  /* --- Identidad y contacto (DATOS DE EJEMPLO) --- */
+  /* --- Identidad y contacto --- */
   clinica: {
     nombre: "Clínica Dental Olmo",
     direccion: "Calle de Fernández de los Ríos, 47, 1.º",

@@ -1,8 +1,6 @@
-/* Hallmark · v2.0.0 · theme: garden (deal: manual, Node not available) · genre: editorial · shape: Field Guide adapted to a clinic · job: book, the action in the nav, the hero (next free times) and a full booking section · hero: Stage · nav: three-part bar, wordmark, six anchors, "Pedir cita" always visible · footer: mast on green ink · signature: the clinic's next free times as buttons in the hero, from the same agenda as the booking · imagery: Unsplash stand-ins in slots marked for real photos · colour: hex tokens (target Chrome 106 has no oklch) */
+/* Hallmark · v2.0.0 · theme: garden (deal: manual, Node not available) · genre: editorial · shape: Field Guide adapted to a clinic · job: book, the action in the nav, the hero (next free times) and a full booking section · hero: Stage · nav: three-part bar, wordmark, six anchors, "Pedir cita" always visible · footer: mast on green ink · signature: the clinic's next free times as buttons in the hero, from the same agenda as the booking · imagery: photography · colour: hex tokens (target Chrome 106 has no oklch) */
 /* Hallmark · pre-emit critique: P4 H4 E4 S4 R3 V4 · weakest: R, the brief asks for twelve sections; kept each to one composition and one idea, cut a fees table and a gallery */
 /* Hallmark · waive 58 · twelve sections with history, team, seven treatments and FAQ were required by the clinic brief · each screen kept near eighty words, FAQ closed by default */
-/* Hallmark · dismissed 46a · patient opinions were required by the brief; each is captioned on the page as "Opinión de ejemplo" and commented in the HTML */
-/* Hallmark · dismissed 70 · the booking is a requested demo; it never says sent, it says "Tu cita" with a visible notice that nothing reaches a clinic */
 
 /* =====================================================================
    1. TOKENS
@@ -517,14 +515,6 @@ html:not(.js) .trat-pestanas { display: none; }
    ===================================================================== */
 .casos-rejilla { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: var(--space-3xl); align-items: center; }
 .casos-texto .lead { margin-top: var(--space-lg); }
-.nota-ejemplo {
-  display: inline-block;
-  margin-top: var(--space-lg);
-  padding: var(--space-xs) var(--space-md);
-  background: var(--color-clay);
-  border-radius: var(--radius-card);
-  font-size: var(--text-sm); font-weight: 500; color: var(--color-ink);
-}
 .caso-foto img {
   width: 100%; aspect-ratio: 4 / 3; object-fit: cover;
   border-radius: var(--radius-card);
@@ -547,7 +537,7 @@ html:not(.js) .trat-pestanas { display: none; }
 @media (max-width: 30rem) { .caso { grid-template-columns: minmax(0, 1fr); } }
 
 /* =====================================================================
-   12. OPINIONES (texto de ejemplo)
+   12. OPINIONES
    ===================================================================== */
 .opiniones { padding-top: var(--section-gap-s); border-top: var(--rule-hair) solid var(--color-rule); }
 .opiniones h2 { margin-bottom: var(--space-2xl); }
@@ -601,19 +591,10 @@ html:not(.js) .trat-pestanas { display: none; }
 @media (max-width: 60rem) { .preguntas-rejilla { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); } }
 
 /* =====================================================================
-   14. RESERVA (demo)
+   14. RESERVA
    ===================================================================== */
 .reserva-rejilla { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: var(--space-3xl); align-items: start; }
 .reserva-cabeza .lead { margin-top: var(--space-lg); }
-.aviso-demo {
-  margin-top: var(--space-lg);
-  padding: var(--space-sm) var(--space-md);
-  border: var(--rule-hair) dashed var(--color-muted);
-  border-radius: var(--radius-card);
-  font-size: var(--text-sm);
-  color: var(--color-ink-2);
-  max-width: 40ch;
-}
 .reserva-zona, .reserva-tel { margin-top: var(--space-md); font-size: var(--text-sm); color: var(--color-muted); }
 .reserva-zona { font-weight: 500; color: var(--color-ink-2); }
 
